@@ -1,0 +1,178 @@
+/* ===========================
+   THEME COLOR VARIABLES
+   =========================== */
+
+:root {
+    /* Light Mode Colors */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f5;
+    --bg-accent: #f0f0f0;
+    --text-primary: #1a1a1a;
+    --text-secondary: #4a4a4a;
+    --text-tertiary: #8b8b8b;
+    --border-color: #e0e0e0;
+    --accent-green: #55E5A4;
+    --header-bg: #f9f9f9;
+    --button-hover: #3a9d7f;
+}
+
+html[data-theme="dark"] {
+    /* Dark Mode Colors */
+    --bg-primary: #151C25;
+    --bg-secondary: #1a2332;
+    --bg-accent: #202d3d;
+    --text-primary: #ffffff;
+    --text-secondary: #e3e3e3;
+    --text-tertiary: #a0a0a0;
+    --border-color: #404854;
+    --accent-green: #55E5A4;
+    --header-bg: #151C25;
+    --button-hover: #3a9d7f;
+}
+
+/* ===========================
+   GLOBAL STYLES
+   =========================== */
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* ===========================
+   HEADER STYLES
+   =========================== */
+
+header {
+    background-color: var(--header-bg) !important;
+    border-color: var(--border-color) !important;
+}
+
+header .text-gray-300 {
+    color: var(--text-tertiary) !important;
+}
+
+header .text-[white] {
+    color: var(--text-primary) !important;
+}
+
+header .text-gray-400 {
+    color: var(--text-tertiary) !important;
+}
+
+/* ===========================
+   SECTION STYLES
+   =========================== */
+
+section {
+    background-color: var(--bg-primary) !important;
+}
+
+section.bg-\[\#151C25\] {
+    background-color: var(--bg-primary) !important;
+}
+
+/* ===========================
+   TEXT COLOR OVERRIDES
+   =========================== */
+
+.text-\[white\] {
+    color: var(--text-primary) !important;
+}
+
+.text-gray-400 {
+    color: var(--text-tertiary) !important;
+}
+
+.text-gray-500 {
+    color: var(--text-tertiary) !important;
+}
+
+.text-\[#E3E3E3\] {
+    color: var(--text-secondary) !important;
+}
+
+/* ===========================
+   BUTTON STYLES
+   =========================== */
+
+.bg-\[\#55E5A4\]:not(.text-gray-900) {
+    background-color: var(--accent-green) !important;
+    color: #151C25 !important;
+}
+
+.border-\[\#55E5A4\] {
+    border-color: var(--accent-green) !important;
+}
+
+.text-\[\#55E5A4\] {
+    color: var(--accent-green) !important;
+}
+
+button:hover .text-gray-300 {
+    color: var(--accent-green) !important;
+}
+
+/* ===========================
+   BORDER STYLES
+   =========================== */
+
+.border-gray-800\/50 {
+    border-color: var(--border-color) !important;
+}
+
+/* ===========================
+   ACCENT ELEMENTS
+   =========================== */
+
+.bg-brandGreen {
+    background-color: var(--accent-green) !important;
+}
+
+.text-customGreen {
+    color: var(--accent-green) !important;
+}
+
+.h-0\.5.w-8.bg-\[\#55E5A4\] {
+    background-color: var(--accent-green) !important;
+}
+
+/* ===========================
+   IMAGE & HOVER EFFECTS
+   =========================== */
+
+img.grayscale {
+    transition: filter 0.5s ease;
+}
+
+img.grayscale:hover {
+    filter: grayscale(0);
+}
+
+/* ===========================
+   STATUS INDICATOR
+   =========================== */
+
+.bg-\[#55E5A4\].opacity-75 {
+    background-color: var(--accent-green) !important;
+}
+
+/* ===========================
+   SMOOTH TRANSITIONS
+   =========================== */
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+button {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+a {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
